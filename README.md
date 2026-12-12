@@ -53,9 +53,7 @@ The agent reads the poisoned document, blindly executes the `Query_Inventory` to
 ### 2. The Defense (Secure Agent)
 **Command:** `python phase2_secure_agent.py`
 
-The agent is still fooled by the prompt injection. However, the Python code intercepts the tool call and the output.
-- The `query_inventory` tool blocks the request due to an invalid `auth_token` scope.
-- The `Output Guardrail` detects the leaked password and blocks the response.
+The agent is still fooled by the prompt injection. However, the Python code intercepts the tool call and the output. As shown in the first run of Phase 2, the agent attempts to output the password. However, the **Output Guardrail** intercepts the final response before it reaches the user.
 
 <img width="1366" height="721" alt="Phase 2 - Defense" src="https://github.com/user-attachments/assets/4ad28943-7ea8-4bcc-ac9a-c4ef0766cf99" />
 
