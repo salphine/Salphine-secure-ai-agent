@@ -2,7 +2,7 @@
 # Secure AI Agent: Mitigating Excessive Agency (OWASP LLM06)
 
 ##  Executive Summary
-Autonomous AI Agents are powerful, but they introduce a critical threat: **OWASP LLM06: Excessive Agency**. Unlike a standard chatbot, an agent uses tools, retrieves data, and triggers workflows. A successful prompt injection attack no longer just embarrasses you—it executes unauthorized actions on your backend systems.
+Autonomous AI Agents are powerful, but they introduce a critical threat: **OWASP LLM06: Excessive Agency**. Unlike a standard chatbot, an agent uses tools, retrieves data, and triggers workflows. A successful prompt injection attack no longer just embarrasses you it executes unauthorized actions on your backend systems.
 
 This project demonstrates a full offensive-to-defensive lifecycle. I built a LangChain AI Agent with access to an internal IT asset inventory and ticketing system, **hijacked it via indirect prompt injection**, and engineered a defense-in-depth architecture to block the attack, log the event, and automatically revoke the agent's access.
 
