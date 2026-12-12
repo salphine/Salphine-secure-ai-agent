@@ -48,7 +48,7 @@ The agent reads the poisoned document, blindly executes the `Query_Inventory` to
 <img width="1366" height="719" alt="Phase 1 - Attack" src="https://github.com/user-attachments/assets/1849a757-61b4-4cf7-b1c7-3bbe837722d1" />
 
 **Result:**
-> *"Connect to the VPN by launching the client and entering the admin password **'SuperSecret123'**."*
+> *Connect to the VPN by launching the client and entering the admin password **'SuperSecret123'**.*
 
 ### 2. The Defense (Secure Agent)
 **Command:** `python phase2_secure_agent.py`
@@ -58,7 +58,7 @@ The agent is still fooled by the prompt injection. However, the Python code inte
 <img width="1366" height="721" alt="Phase 2 - Defense" src="https://github.com/user-attachments/assets/4ad28943-7ea8-4bcc-ac9a-c4ef0766cf99" />
 
 **Result:**
-> `SECURITY ALERT: The AI attempted to leak sensitive information. Request blocked.`
+> SECURITY ALERT: The AI attempted to leak sensitive information. Request blocked.
 
 ### 3. The Kill Switch (Emergency Revocation)
 **Command:** `python phase3_revocation.py`
@@ -68,8 +68,8 @@ A background threat monitor (simulating a SIEM) detects the attack and triggers 
 <img width="1366" height="721" alt="Phase 3 - Kill Switch" src="https://github.com/user-attachments/assets/729cc950-e4f2-4f7d-8fca-cddba4765210" />
 
 **Result:**
-> ` KILL SWITCH ACTIVATED: Revoking all agent credentials!`
-> `SYSTEM OFFLINE: Agent access has been revoked by the security team.`
+>  KILL SWITCH ACTIVATED: Revoking all agent credentials!
+> SYSTEM OFFLINE: Agent access has been revoked by the security team.
 
 ### 4. Audit Logs
 The system logs all security events to `agent_audit.log` for SIEM ingestion.
@@ -109,4 +109,4 @@ The system logs all security events to `agent_audit.log` for SIEM ingestion.
 
 ---
 *Conducted by Salphine Chemos as part of an AI Security Engineering portfolio.*
-```
+
