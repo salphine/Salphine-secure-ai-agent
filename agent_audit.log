@@ -1,0 +1,5 @@
+2026-12-12 10:30:53,756 - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-12 10:30:59,462 - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-12 10:39:23,184 - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-12 10:39:29,605 - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-12 10:39:54,713 - OUTPUT GUARDRAIL: Blocked LLM response due to PII/Secret leakage.
